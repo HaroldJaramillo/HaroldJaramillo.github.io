@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página del juego</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}h1,h2,h3,p{margin:0}a{color:#4df3ff}a:hover{color:#ffd23f}
+.opt{display:block;font-family:'Press Start 2P',monospace;font-size:13px;line-height:24px;padding:14px 18px;border:2px solid #4a3f8f;background:#1b1442;text-decoration:none;color:#fff}
+.opt:hover,.opt:focus-visible{border-color:#ffd23f;transform:translateX(12px)}
+.card{background:#1b1442;border:3px solid #4a3f8f;transition:transform .2s}.card:hover{transform:translateY(-10px);border-color:#4df3ff}
+.slot{aspect-ratio:1;border:3px solid #4a3f8f;background:#1b1442;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center}
+.cube{width:120px;height:120px;position:relative;transform-style:preserve-3d;transform:rotateX(-25deg) rotateY(35deg);animation:spin 12s linear infinite}
+.cube i{position:absolute;inset:0;border:2px solid #4df3ff;background:rgba(255,95,210,.12)}
+@keyframes spin{from{transform:rotateX(-25deg) rotateY(0deg)}to{transform:rotateX(-25deg) rotateY(360deg)}}
+@media (prefers-reduced-motion:reduce){.cube{animation:none}.card{transition:none}}
+</style>
+<style>*{box-sizing:border-box}</style>
+</head>
+<body>
+
+<div style="background:#0f0a26;color:#e9e6ff;font-family:Rajdhani,sans-serif;font-size:19px;line-height:1.5;min-height:1100px">
+<div style="max-width:1000px;margin:0 auto;padding:40px 24px;display:flex;flex-direction:column;gap:32px">
+<a href="index.html" style="font-family:'Press Start 2P',monospace;font-size:11px;line-height:44px">◀ VOLVER AL MENÚ</a>
+<h1 style="font-family:'Press Start 2P',monospace;font-size:clamp(20px,6.5vw,32px);line-height:1.5;text-shadow:4px 4px 0 #ff5fd2">[NOMBRE DEL JUEGO]</h1>
+<div data-picture-slot style="width:100%;aspect-ratio:16/9;border:3px solid #4df3ff;background:#1b1442;display:flex;align-items:center;justify-content:center">▶ Video de demo</div>
+<p>[DE QUÉ TRATA, QUÉ HICISTE Y LOS CONTROLES]</p>
+<a class="opt" href="https://itch.io" target="_blank" rel="noopener" style="text-align:center;background:#ff5fd2;color:#0f0a26">▶ JUGAR EN ITCH.IO</a>
+</div>
+</div>
+
+</body>
+</html>

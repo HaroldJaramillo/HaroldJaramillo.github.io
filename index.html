@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio de Harold</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}h1,h2,h3,p{margin:0}a{color:#4df3ff}a:hover{color:#ffd23f}
+.opt{display:block;font-family:'Press Start 2P',monospace;font-size:13px;line-height:24px;padding:14px 18px;border:2px solid #4a3f8f;background:#1b1442;text-decoration:none;color:#fff}
+.opt:hover,.opt:focus-visible{border-color:#ffd23f;transform:translateX(12px)}
+.card{background:#1b1442;border:3px solid #4a3f8f;transition:transform .2s}.card:hover{transform:translateY(-10px);border-color:#4df3ff}
+.slot{aspect-ratio:1;border:3px solid #4a3f8f;background:#1b1442;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center}
+.cube{width:120px;height:120px;position:relative;transform-style:preserve-3d;transform:rotateX(-25deg) rotateY(35deg);animation:spin 12s linear infinite}
+.cube i{position:absolute;inset:0;border:2px solid #4df3ff;background:rgba(255,95,210,.12)}
+@keyframes spin{from{transform:rotateX(-25deg) rotateY(0deg)}to{transform:rotateX(-25deg) rotateY(360deg)}}
+@media (prefers-reduced-motion:reduce){.cube{animation:none}.card{transition:none}}
+</style>
+<style>*{box-sizing:border-box}</style>
+</head>
+<body>
+
+<div style="background:#0f0a26;color:#e9e6ff;font-family:Rajdhani,sans-serif;font-size:19px;line-height:1.5">
+<header style="background:radial-gradient(circle at 75% 35%,#3d2485,#0f0a26 65%);border-bottom:4px solid #ff5fd2">
+<div style="max-width:1140px;margin:0 auto;padding:32px 24px 72px;display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-family:'Press Start 2P',monospace;font-size:11px"><span style="color:#ff5fd2">♥ ♥ ♥</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 min(500px,100%);display:flex;flex-direction:column;gap:24px">
+<h1 style="font-family:'Press Start 2P',monospace;font-size:clamp(20px,6.5vw,44px);line-height:1.35;text-shadow:5px 5px 0 #ff5fd2">HAROLD<br>JARAMILLO</h1>
+<p style="font-size:24px;font-weight:700">Programador de videojuegos · Animador 3D</p>
+<nav style="display:flex;flex-direction:column;gap:12px;max-width:380px"><a class="opt" href="#niveles">▶ EXPLORAR NIVELES</a><a class="opt" href="#personaje">SOBRE MÍ</a><a class="opt" href="#historia">HISTORIA</a><a class="opt" href="#contacto">MULTIJUGADOR (CONTACTO)</a></nav>
+</div>
+<div style="flex:0 1 420px;width:100%;display:flex;flex-direction:column;align-items:center;gap:56px">
+<div data-picture-slot style="display:flex;align-items:center;justify-content:center;color:#c9c4f0;width:100%;aspect-ratio:3/4;border:3px solid #4df3ff;background:rgba(27,20,66,.6)">Tu personaje 3D (PNG sin fondo)</div>
+<div aria-hidden="true" class="cube"><i style="transform:rotateY(0deg) translateZ(60px)"></i><i style="transform:rotateY(90deg) translateZ(60px)"></i><i style="transform:rotateY(180deg) translateZ(60px)"></i><i style="transform:rotateY(270deg) translateZ(60px)"></i><i style="transform:rotateX(90deg) translateZ(60px)"></i><i style="transform:rotateX(-90deg) translateZ(60px)"></i></div>
+</div>
+</div>
+</div>
+</header>
+<main style="max-width:1140px;margin:0 auto;padding:32px 24px 80px;display:flex;flex-direction:column;gap:40px">
+<div id="niveles" style="display:flex;flex-direction:column;gap:12px;padding-top:40px"><span style="font-family:'Press Start 2P',monospace;font-size:11px;color:#4df3ff">ELIGE</span><h2 style="font-family:'Press Start 2P',monospace;font-size:clamp(20px,6.5vw,28px);line-height:1.4">SELECCIONA UN NIVEL</h2></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:24px"><a href="juego.html" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;display:grid"><article class="card"><div data-picture-slot style="display:flex;align-items:center;justify-content:center;color:#c9c4f0;aspect-ratio:4/3;background:linear-gradient(160deg,#3b1d6e,#120b2e)">Portada del juego</div><div style="padding:20px;display:flex;flex-direction:column;gap:12px"><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#ffd23f">NIVEL 01</span><h3 style="font-size:26px">[JUEGO 1]</h3><p>[GÉNERO Y TU PAPEL] · ▶ JUGAR Y VER DEMO</p></div></article></a><a href="juego.html" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;display:grid"><article class="card"><div data-picture-slot style="display:flex;align-items:center;justify-content:center;color:#c9c4f0;aspect-ratio:4/3;background:linear-gradient(160deg,#3b1d6e,#120b2e)">Portada del juego</div><div style="padding:20px;display:flex;flex-direction:column;gap:12px"><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#ffd23f">NIVEL 02</span><h3 style="font-size:26px">[JUEGO 2]</h3><p>[GÉNERO Y TU PAPEL] · ▶ JUGAR Y VER DEMO</p></div></article></a></div>
+<h2 style="font-family:'Press Start 2P',monospace;font-size:clamp(20px,6.5vw,28px);line-height:1.4;padding-top:40px">ANIMACIONES</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:24px"><article class="card"><div data-picture-slot style="display:flex;align-items:center;justify-content:center;color:#c9c4f0;aspect-ratio:4/3;background:linear-gradient(160deg,#6e1d55,#120b2e)">▶ Reel</div><div style="padding:20px;display:flex;flex-direction:column;gap:12px"><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#ffd23f">ANIMACIÓN</span><h3 style="font-size:26px">Reel 3D</h3><p>Modelado, animación y video. [PROGRAMAS]</p></div></article><article class="card"><div data-picture-slot style="display:flex;align-items:center;justify-content:center;color:#c9c4f0;aspect-ratio:4/3;background:linear-gradient(160deg,#6e1d55,#120b2e)">▶ Video</div><div style="padding:20px;display:flex;flex-direction:column;gap:12px"><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#ffd23f">ANIMACIÓN</span><h3 style="font-size:26px">[OTRA ANIMACIÓN]</h3><p>Modelado, animación y video. [PROGRAMAS]</p></div></article></div>
+<div id="personaje" style="display:flex;flex-direction:column;gap:12px;padding-top:40px"><span style="font-family:'Press Start 2P',monospace;font-size:11px;color:#4df3ff">SOBRE MÍ</span><h2 style="font-family:'Press Start 2P',monospace;font-size:clamp(20px,6.5vw,28px);line-height:1.4">MIS HERRAMIENTAS</h2></div><p>[DOS LÍNEAS SOBRE QUIÉN ERES Y QUÉ BUSCAS]</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px"><div class="slot"><b style="font-family:'Press Start 2P',monospace;font-size:14px;color:#4df3ff">UE5</b><span>Unreal Engine</span></div><div class="slot"><b style="font-family:'Press Start 2P',monospace;font-size:14px;color:#4df3ff">BP</b><span>Blueprints</span></div><div class="slot"><b style="font-family:'Press Start 2P',monospace;font-size:14px;color:#4df3ff">AI</b><span>Behavior Trees</span></div><div class="slot"><b style="font-family:'Press Start 2P',monospace;font-size:14px;color:#4df3ff">UI</b><span>Interfaces</span></div><div class="slot"><b style="font-family:'Press Start 2P',monospace;font-size:14px;color:#4df3ff">PY</b><span>Python</span></div><div class="slot"><b style="font-family:'Press Start 2P',monospace;font-size:14px;color:#4df3ff">3D</b><span>Animación</span></div><div class="slot"><b style="font-family:'Press Start 2P',monospace;font-size:14px;color:#4df3ff">VID</b><span>Video digital</span></div><div class="slot"><b style="font-family:'Press Start 2P',monospace;font-size:14px;color:#4df3ff">+</b><span>[OTRA]</span></div></div>
+<div id="historia" style="display:flex;flex-direction:column;gap:12px;padding-top:40px"><span style="font-family:'Press Start 2P',monospace;font-size:11px;color:#4df3ff">PROGRESO</span><h2 style="font-family:'Press Start 2P',monospace;font-size:clamp(20px,6.5vw,28px);line-height:1.4">MODO HISTORIA</h2></div><div style="display:flex;flex-direction:column;gap:20px"><article style="border-left:4px solid #4df3ff;background:#1b1442;padding:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><div style="flex:1 1 400px"><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#4df3ff">MISIÓN 1</span><h3 style="font-size:28px">Técnico en Animación 3D y Video Digital</h3><p>[INSTITUCIÓN] · [AÑO]</p></div><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#4df3ff">★ COMPLETADA</span></article><article style="border-left:4px solid #ff5fd2;background:#1b1442;padding:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><div style="flex:1 1 400px"><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#ff5fd2">MISIÓN 2</span><h3 style="font-size:28px">Ingeniero de Sistemas y Computación</h3><p>[UNIVERSIDAD] · [AÑO]</p></div><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#ff5fd2">★ COMPLETADA</span></article><article style="border-left:4px solid #ffd23f;background:#1b1442;padding:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><div style="flex:1 1 400px"><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#ffd23f">MISIÓN FINAL</span><h3 style="font-size:28px">Magíster en Diseño y Desarrollo de Videojuegos</h3><p>UNIR</p></div><span style="font-family:'Press Start 2P',monospace;font-size:10px;color:#ffd23f">⏳ CERTIFICACIÓN EN TRÁMITE</span></article></div>
+<footer id="contacto" style="margin-top:40px;border:4px solid #ffd23f;padding:48px 24px;text-align:center;display:flex;flex-direction:column;gap:24px"><h2 style="font-family:'Press Start 2P',monospace;font-size:clamp(20px,6.5vw,28px);line-height:1.5">¿CONTINUAR?</h2><p>Hagamos equipo.</p><p>[CORREO] · [LINKEDIN] · [GITHUB] · [ITCH.IO] · [CV EN PDF]</p></footer>
+</main>
+</div>
+
+</body>
+</html>
